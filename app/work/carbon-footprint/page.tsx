@@ -14,7 +14,7 @@ export default function CarbonFootprintPage() {
   return (
     <div className="tw-py-20">
       <ProjectIntro
-        projectname="Houston Carbon Footprint"
+        projectname="Carbon Footprint"
         description="I built a WordPress experience that helps people explore the sources of Houston's carbon emissions and estimate their own annual footprint. The project combines a custom theme and calculator plugin with a separate Node.js API, connecting an accessible form to a live estimate and visual result."
         srcname="/carbon-footprint/carbonmock.png"
       />
