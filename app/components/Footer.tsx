@@ -26,7 +26,7 @@ const footer = () => {
         <div className="tw-container tw-mx-auto tw-flex tw-justify-center ">
           <footer className="  tw-justify-center lg:tw-justify-between  tw-py-6  ">
             <p className="tw-text-white">
-              ©  {year} Copyright by Jaiquez. All rights reversed
+              ©  {year} Copyright by Jaiquez. All rights reserved
             </p>
             <hr />
           </footer>

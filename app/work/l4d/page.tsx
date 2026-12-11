@@ -35,7 +35,7 @@ function Left4Dead() {
   return (
     <div className="tw-py-20">
       <ProjectIntro
-        projectname="Forum Gaming Site"
+        projectname="L4D Forum Web Application"
         description="For this project, I redesigned the Left 4 Dead website to showcase a modern gaming hub with an integrated forum feature. The original site (https://www.l4d.com/l4d/home.php) had potential but lacked contemporary usability and visual design. I rebuilt it with a focus on user experience, featuring a fully functional forum system that allows players to post, reply, react, and engage in threaded discussions. The objective was to create a platform where gamers can discuss the game, share experiences, and build community through interactive forum features."
         srcname="/l4d/Mockup.png"
       />
